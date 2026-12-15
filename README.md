@@ -34,6 +34,6 @@ cindy:books app> gradle bootRun
 
 This command builds both the java and react components of the application and serves everything using Tomcat over port 8080.  With the application running, go back to the browser, and reload the page to test that your application is running.
 
-Check out our [Java development guide](https://okteto.com/docs/samples/java) to learn how to hot-reload your application, connect a remote debugger, and many more.
+Check out our [Java development guide](https://www.okteto.com/docs/application-environments/develop/java/) to learn how to hot-reload your application, connect a remote debugger, and many more.
 
 
